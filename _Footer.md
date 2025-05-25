@@ -2,7 +2,7 @@
 
 <div align="center">
 
-📘 **Reto Final Sistemas Operativos**
+**Reto Final Sistemas Operativos**
 
 Desarrollado por:  
 **Danna Mendoza**
