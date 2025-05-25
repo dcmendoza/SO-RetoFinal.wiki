@@ -1,4 +1,4 @@
-# 📚 **Wiki**
+## 📚 **Wiki**
 
-- [🧩 Informe ](./)
+- [🧩 Informe ](./InformeTecnico)
 - [👤 Instrucciones de Uso](./InstruccionesDeUso)
